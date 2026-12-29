@@ -1,13 +1,13 @@
 {% set name = "pycap-dss" %}
-{% set version = "1.3.1" %}
+{% set version = "1.3.3" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/pycap_dss-{{ version }}.tar.gz
-  sha256: c441c4623588e1754d5422e6f8eaae707dc174eb71fa0b53460ff49745d31b8e
+  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/pycap-dss-{{ version }}.tar.gz
+  sha256: af85de627112e62d2ef99ad0bdb5968b02a3790afd4079e0885f514bac938118
 
 build:
   noarch: python
