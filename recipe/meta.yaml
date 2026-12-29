@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/pycap_dss-{{ version }}.tar.gz
-  sha256: af85de627112e62d2ef99ad0bdb5968b02a3790afd4079e0885f514bac938118
+  sha256: 5f2bc06a8007495320e3db8fdca3962e2e1192b3b1acfbcbf8b207047761c721
 
 build:
   noarch: python
